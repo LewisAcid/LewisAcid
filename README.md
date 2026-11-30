@@ -146,17 +146,12 @@
 <p><sub>Recently created public repositories, newest first. Updated daily.</sub></p>
 
 <ul>
-  <li><a href="https://github.com/LewisAcid/lerobot-robot-seeed-b601-TacCap"><b>lerobot-robot-seeed-b601-TacCap</b></a> <sub>· Python</sub><br><sub>No description provided</sub></li>
-  <li><a href="https://github.com/LewisAcid/MkDocsMaterialDemo"><b>MkDocsMaterialDemo</b></a><br><sub>No description provided</sub></li>
+  <li><a href="https://github.com/LewisAcid/lerobot-robot-seeed-b601-TacCap"><b>lerobot-robot-seeed-b601-TacCap</b></a> <sub>· Python</sub><br><sub>LeRobot follower robot integration for Seeed reBot Arm B601 (DM/RS) and Xense TacCap grip…</sub></li>
 </ul>
 
 <h3>🌱 Latest Forks</h3>
 
-<ul>
-  <li><a href="https://github.com/LewisAcid/DOBOT_NOVA5_ROS2_V4"><b>DOBOT_NOVA5_ROS2_V4</b></a><br><sub>About Demo of NOVA5 ; Dobot V4 version ROS2</sub></li>
-  <li><a href="https://github.com/LewisAcid/openpi"><b>openpi</b></a><br><sub>No description provided</sub></li>
-  <li><a href="https://github.com/LewisAcid/Kalman-and-Bayesian-Filters-in-Python"><b>Kalman-and-Bayesian-Filters-in-Python</b></a> <sub>· Jupyter Notebook</sub><br><sub>Kalman Filter book using Jupyter Notebook. Focuses on building intuition and experience,…</sub></li>
-</ul>
+<p><sub>No public forks yet.</sub></p>
 
 <p><a href="https://github.com/LewisAcid?tab=repositories">View all repositories →</a></p>
 
