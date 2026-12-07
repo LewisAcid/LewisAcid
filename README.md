@@ -1,4 +1,4 @@
-<h1 align="left">Hi there! I'm Fan Wu 👋</h1>
+<h1 align="left">Hi there! I'm Wu Fan 👋</h1>
 
 <table>
 <tr>
